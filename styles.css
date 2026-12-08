@@ -122,8 +122,15 @@ h2 { margin-bottom: 0; font-size: clamp(32px, 4vw, 46px); line-height: 1.08; let
 .principles h3 { margin: 12px 0 7px; font-size: 17px; letter-spacing: -.03em; }
 .principles p { margin-bottom: 0; color: var(--muted); font-size: 13px; }
 
+.education-section { padding-top: 70px; }
+.education-card { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 23px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.education-label { color: var(--accent); font: 10px var(--mono); letter-spacing: .1em; }
+.education-card h3 { margin: 10px 0 5px; font-size: 20px; letter-spacing: -.04em; }
+.education-card p { margin-bottom: 0; color: var(--muted); font-size: 14px; }
+.education-date { flex-shrink: 0; color: #b4c0b5; font: 10px var(--mono); letter-spacing: .08em; }
+
 .skills-section { padding-top: 70px; }
-.skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); }
+.skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); }
 .skill-group { min-height: 147px; padding: 22px 18px 22px 0; }
 .skill-group + .skill-group { padding-left: 24px; border-left: 1px solid var(--line); }
 .skill-items { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 19px; }
@@ -132,7 +139,12 @@ h2 { margin-bottom: 0; font-size: clamp(32px, 4vw, 46px); line-height: 1.08; let
 .contact-section { position: relative; min-height: 290px; display: flex; align-items: center; justify-content: space-between; gap: 30px; overflow: hidden; margin-top: 20px; margin-bottom: 66px; padding: 48px 52px; border: 1px solid #3a4b3b; border-radius: 11px; background: linear-gradient(115deg, #1b2820, #18221c 75%); }
 .contact-section .eyebrow { margin-bottom: 15px; }
 .contact-section h2 { position: relative; z-index: 1; font-size: clamp(34px, 4vw, 48px); }
-.contact-section .button { position: relative; z-index: 1; flex-shrink: 0; }
+.contact-links { position: relative; z-index: 1; display: grid; justify-items: start; gap: 18px; }
+.contact-links .button { flex-shrink: 0; }
+.contact-details { display: grid; gap: 9px; }
+.contact-details a { display: grid; gap: 2px; color: #e0e6df; font-size: 13px; }
+.contact-details a:hover { color: var(--accent); }
+.contact-details span { color: var(--muted); font: 9px var(--mono); letter-spacing: .1em; }
 .contact-orbit { position: absolute; right: 145px; bottom: -180px; width: 400px; height: 400px; border: 1px solid rgba(196, 241, 124, .16); border-radius: 50%; box-shadow: 0 0 0 32px rgba(196, 241, 124, .025), 0 0 0 68px rgba(196, 241, 124, .025); }
 .site-footer { display: flex; align-items: center; justify-content: space-between; min-height: 88px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
 .site-footer p { margin: 0; }
@@ -148,6 +160,9 @@ h2 { margin-bottom: 0; font-size: clamp(32px, 4vw, 46px); line-height: 1.08; let
   .project-performhub .project-art { height: 130px; }
   .project-card > p { min-height: 78px; }
   .design-preview { height: 215px; }
+  .skills-grid { grid-template-columns: repeat(2, 1fr); }
+  .skill-group:nth-child(3) { padding-left: 0; border-left: 0; }
+  .skill-group:nth-child(n + 3) { border-top: 1px solid var(--line); }
 }
 
 @media (max-width: 640px) {
@@ -183,13 +198,15 @@ h2 { margin-bottom: 0; font-size: clamp(32px, 4vw, 46px); line-height: 1.08; let
   .about-copy { margin-top: 23px; }
   .principles { grid-template-columns: 1fr; gap: 22px; margin-top: 36px; }
   .principles > div { max-width: none; }
+  .education-card { align-items: start; flex-direction: column; gap: 15px; }
+  .education-card h3 { font-size: 18px; }
   .skills-grid { grid-template-columns: 1fr; }
   .skill-group { min-height: 0; padding: 20px 0; }
   .skill-group + .skill-group { padding-left: 0; border-top: 1px solid var(--line); border-left: 0; }
   .skill-items { margin-top: 13px; }
   .contact-section { min-height: 0; display: block; margin-top: 0; margin-bottom: 40px; padding: 32px 24px; }
   .contact-section h2 { font-size: 38px; }
-  .contact-section .button { margin-top: 25px; }
+  .contact-links { margin-top: 25px; }
   .contact-orbit { right: -210px; bottom: -250px; }
   .site-footer { min-height: 78px; gap: 12px; }
   .site-footer p { display: none; }
