@@ -126,11 +126,16 @@ h2 { margin-bottom: 0; font-size: clamp(32px, 4vw, 46px); line-height: 1.08; let
 .principles p { margin-bottom: 0; color: var(--muted); font-size: 13px; }
 
 .education-section { padding-top: 70px; }
-.education-card { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 23px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.education-list { border-top: 1px solid var(--line); }
+.education-card { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 23px 0; border-bottom: 1px solid var(--line); }
 .education-label { color: var(--accent); font: 10px var(--mono); letter-spacing: .1em; }
 .education-card h3 { margin: 10px 0 5px; font-size: 20px; letter-spacing: -.04em; }
 .education-card p { margin-bottom: 0; color: var(--muted); font-size: 14px; }
 .education-date { flex-shrink: 0; color: #b4c0b5; font: 10px var(--mono); letter-spacing: .08em; }
+.certification-block { margin-top: 38px; }
+.certification-block > h3 { margin-bottom: 16px; font-size: 20px; letter-spacing: -.04em; }
+.certification-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.certification-list li { padding: 15px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); color: #d2dbd2; font-size: 13px; }
 
 .skills-section { padding-top: 70px; }
 .skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); }
@@ -166,6 +171,7 @@ h2 { margin-bottom: 0; font-size: clamp(32px, 4vw, 46px); line-height: 1.08; let
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
   .skill-group:nth-child(3) { padding-left: 0; border-left: 0; }
   .skill-group:nth-child(n + 3) { border-top: 1px solid var(--line); }
+  .certification-list { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 640px) {
@@ -203,6 +209,7 @@ h2 { margin-bottom: 0; font-size: clamp(32px, 4vw, 46px); line-height: 1.08; let
   .principles > div { max-width: none; }
   .education-card { align-items: start; flex-direction: column; gap: 15px; }
   .education-card h3 { font-size: 18px; }
+  .certification-list { grid-template-columns: 1fr; }
   .skills-grid { grid-template-columns: 1fr; }
   .skill-group { min-height: 0; padding: 20px 0; }
   .skill-group + .skill-group { padding-left: 0; border-top: 1px solid var(--line); border-left: 0; }
