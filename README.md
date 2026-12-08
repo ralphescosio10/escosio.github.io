@@ -14,4 +14,4 @@ Then visit `http://localhost:8000`.
 
 ## Deployment
 
-The site is static HTML, CSS, and JavaScript with no build step. The GitHub Actions workflow deploys the site to GitHub Pages whenever changes are pushed to `main`. The site is served at `https://ralphescosio10.github.io/`.
+The site is static HTML, CSS, and JavaScript with no build step. For the first deployment, enable **GitHub Actions** as the source under **Settings > Pages**. After that, the workflow deploys the site whenever changes are pushed to `main`. The site is served at `https://ralphescosio10.github.io/`.
