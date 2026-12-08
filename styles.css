@@ -144,6 +144,10 @@ h2 { margin-bottom: 0; font-size: clamp(32px, 4vw, 46px); line-height: 1.08; let
 .skill-items { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 19px; }
 .skill-items span { padding: 7px 10px; border: 1px solid #344238; border-radius: 5px; color: #d2dbd2; font-size: 12px; }
 
+.cv-section .section-heading { align-items: center; }
+.cv-preview { width: 100%; height: clamp(620px, 85vh, 960px); display: block; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.cv-preview-note { margin: 12px 0 0; color: var(--muted); font-size: 12px; }
+
 .contact-section { position: relative; min-height: 290px; display: flex; align-items: center; justify-content: space-between; gap: 30px; overflow: hidden; margin-top: 20px; margin-bottom: 66px; padding: 48px 52px; border: 1px solid #3a4b3b; border-radius: 11px; background: linear-gradient(115deg, #1b2820, #18221c 75%); }
 .contact-section .eyebrow { margin-bottom: 15px; }
 .contact-section h2 { position: relative; z-index: 1; font-size: clamp(34px, 4vw, 48px); }
@@ -195,6 +199,8 @@ h2 { margin-bottom: 0; font-size: clamp(32px, 4vw, 46px); line-height: 1.08; let
   .section { padding-block: 67px; }
   .section-heading { display: block; margin-bottom: 28px; }
   .section-note { margin-top: 16px; }
+  .cv-section .section-heading .button { margin-top: 20px; }
+  .cv-preview { height: 72vh; min-height: 520px; }
   .project-grid { grid-template-columns: 1fr; gap: 13px; }
   .project-performhub { grid-column: auto; }
   .project-card { padding: 17px; }
