@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101713">
+  <meta name="description" content="Ralph Steven M. Escosio's software development portfolio, featuring personal projects and an ongoing capstone project.">
+  <title>Ralph Steven M. Escosio | Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Ralph Escosio home"><span class="brand-mark">RE</span><span>Ralph Escosio</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#work">Projects</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> SOFTWARE DEVELOPER IN THE MAKING</p>
+        <h1>Thoughtful software.<br><span>Real-world impact.</span></h1>
+        <p class="hero-intro">I'm <strong>Ralph Steven M. Escosio</strong>, an aspiring software developer building practical web applications for real workflows.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="https://github.com/ralphescosio10" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span>Currently developing PerformHub, my ongoing capstone project.</span></div>
+      </div>
+
+      <aside class="profile-card" aria-label="Developer profile">
+        <div class="card-topline"><span>PROFILE / 001</span><span class="availability"><i></i> OPEN TO LEARNING</span></div>
+        <img class="avatar" src="https://avatars.githubusercontent.com/u/196411988?v=4" alt="GitHub profile avatar for Ralph Escosio">
+        <p class="profile-label">FOCUS AREAS</p>
+        <div class="focus-list">
+          <span><b>01</b> Web applications</span>
+          <span><b>02</b> Business workflows</span>
+          <span><b>03</b> Data-driven tools</span>
+        </div>
+        <div class="profile-bottom"><span>PHP + LARAVEL</span><span>PROJECTS / LEARNING</span></div>
+      </aside>
+      <div class="hero-index" aria-hidden="true">PORTFOLIO / <span id="portfolio-year">2026</span></div>
+    </section>
+
+    <section class="work-section section shell" id="work">
+      <div class="section-heading">
+        <div><p class="eyebrow">SELECTED WORK / 03</p><h2>Projects I've built</h2></div>
+        <p class="section-note">Personal projects and a capstone in progress, built around useful everyday workflows.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card project-vat">
+          <div class="project-card-top"><span class="project-number">01</span><span class="project-kind">PERSONAL PROJECT</span></div>
+          <div class="project-art vat-art" aria-hidden="true"><span class="art-currency">%</span><span class="art-lines"></span><span class="art-caption">VAT / REPORTING</span></div>
+          <h3>VAT Relief Management System</h3>
+          <p>A Laravel app for accounting teams to manage client companies, import transactions, prepare VAT schedules, review reports, and track deadlines.</p>
+          <ul class="tag-list" aria-label="Technologies used"><li>Laravel 13</li><li>PHP</li><li>MySQL</li><li>SQLite</li></ul>
+          <a class="project-link" href="https://github.com/ralphescosio10/Vat-Relief-personal-project" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project-card project-payroll">
+          <div class="project-card-top"><span class="project-number">02</span><span class="project-kind">PERSONAL PROJECT</span></div>
+          <div class="project-art payroll-art" aria-hidden="true"><span class="art-pay">$</span><span class="payroll-grid"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="art-caption">PEOPLE / PAYROLL</span></div>
+          <h3>Payroll Management System</h3>
+          <p>A personal payroll application with employee and compensation records, payroll reporting, tax forms, and audit history.</p>
+          <ul class="tag-list" aria-label="Technologies used"><li>Laravel</li><li>PHP</li><li>Blade</li><li>SQLite</li></ul>
+          <a class="project-link" href="https://github.com/ralphescosio10/escosio_payroll-personal-project" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project-card project-performhub">
+          <div class="project-card-top"><span class="project-number">03</span><span class="project-kind">CAPSTONE PROJECT</span></div>
+          <div class="project-art performhub-art" aria-hidden="true"><span class="hub-node hub-node-one"></span><span class="hub-node hub-node-two"></span><span class="hub-node hub-node-three"></span><span class="hub-link hub-link-one"></span><span class="hub-link hub-link-two"></span><span class="art-caption">TALENT / EVENTS</span></div>
+          <h3>PerformHub</h3>
+          <p>An ongoing team capstone connecting performers and event organizers through talent discovery, auditions, and booking workflows.</p>
+          <ul class="tag-list" aria-label="Technologies used"><li>Laravel</li><li>MySQL</li><li>Bootstrap</li><li>Jitsi Meet</li></ul>
+          <a class="project-link" href="https://github.com/migs-enri21/PerformHub-Capstone" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
+          <span class="ongoing-badge"><i></i> IN PROGRESS</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section section shell" id="about">
+      <div class="section-heading">
+        <div><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious by nature.<br>Practical by design.</h2></div>
+        <div class="about-copy">
+          <p>I'm an aspiring software developer interested in building web applications that make complex work easier to manage. My projects include accounting and payroll tools, alongside PerformHub, a collaborative capstone project.</p>
+          <p>I enjoy learning across the stack, shaping clear interfaces, and turning requirements into features people can use.</p>
+        </div>
+      </div>
+      <div class="principles">
+        <div><span>01</span><h3>Understand the workflow</h3><p>Start with the problem and the people using the tool.</p></div>
+        <div><span>02</span><h3>Build with purpose</h3><p>Keep features focused, dependable, and useful.</p></div>
+        <div><span>03</span><h3>Keep improving</h3><p>Learn through iteration, feedback, and collaboration.</p></div>
+      </div>
+    </section>
+
+    <section class="skills-section section shell" id="skills">
+      <div class="section-heading">
+        <div><p class="eyebrow">TOOLS OF THE TRADE</p><h2>Skills & technologies</h2></div>
+        <p class="section-note">Technologies used across my personal and academic projects.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group"><span class="skill-index">01 / LANGUAGES</span><div class="skill-items"><span>PHP</span><span>JavaScript</span><span>HTML</span><span>CSS</span></div></div>
+        <div class="skill-group"><span class="skill-index">02 / FRAMEWORKS</span><div class="skill-items"><span>Laravel</span><span>Blade</span><span>Bootstrap</span></div></div>
+        <div class="skill-group"><span class="skill-index">03 / DATA & TOOLS</span><div class="skill-items"><span>MySQL</span><span>SQLite</span><span>Git & GitHub</span></div></div>
+      </div>
+    </section>
+
+    <section class="contact-section shell" id="contact">
+      <div><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's build something<br><span>useful together.</span></h2></div>
+      <a class="button button-primary" href="https://github.com/ralphescosio10" target="_blank" rel="noopener noreferrer">Connect on GitHub <span aria-hidden="true">↗</span></a>
+      <div class="contact-orbit" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">RE</span><span>Ralph Escosio</span></a>
+    <p>Designed and built with care. <span id="current-year">2026</span></p>
+    <a class="footer-link" href="https://github.com/ralphescosio10" target="_blank" rel="noopener noreferrer">GITHUB <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>
