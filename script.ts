@@ -1,5 +1,5 @@
-const menuToggle = document.querySelector(".menu-toggle");
-const navLinks = document.querySelector("#nav-links");
+const menuToggle = document.querySelector<HTMLButtonElement>(".menu-toggle");
+const navLinks = document.querySelector<HTMLElement>("#nav-links");
 
 if (menuToggle && navLinks) {
   menuToggle.addEventListener("click", () => {
@@ -9,7 +9,7 @@ if (menuToggle && navLinks) {
     navLinks.classList.toggle("is-open", !isOpen);
   });
 
-  navLinks.addEventListener("click", (event) => {
+  navLinks.addEventListener("click", (event: MouseEvent) => {
     if (event.target instanceof Element && event.target.closest("a")) {
       menuToggle.setAttribute("aria-expanded", "false");
       menuToggle.setAttribute("aria-label", "Open navigation");
@@ -18,12 +18,14 @@ if (menuToggle && navLinks) {
   });
 }
 
-const year = document.querySelector("#current-year");
+const currentYear = String(new Date().getFullYear());
+const year = document.querySelector<HTMLElement>("#current-year");
+const portfolioYear = document.querySelector<HTMLElement>("#portfolio-year");
+
 if (year) {
-  year.textContent = String(new Date().getFullYear());
+  year.textContent = currentYear;
 }
 
-const portfolioYear = document.querySelector("#portfolio-year");
 if (portfolioYear) {
-  portfolioYear.textContent = String(new Date().getFullYear());
+  portfolioYear.textContent = currentYear;
 }
